@@ -5,7 +5,7 @@
 ---
 
 ## 🕒 METADATA PHIÊN GẦN NHẤT (LAST SESSION METADATA)
-- **Thời gian cập nhật:** `2026-11-28 12:51:00 +07:00` (Trưa Thứ Bảy)
+- **Thời gian cập nhật:** `2026-11-28 13:56:00 +07:00` (Chiều Thứ Bảy)
 - **Thiết bị & Môi trường:** `Windows PC` — Branch: `main`
 - **Tài liệu chiến lược trọng yếu vừa ban hành:**
   - [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md)
@@ -17,6 +17,7 @@
   - [`Plan/He-Thong-Ren-Luyen-Than-Kinh-Y-Chi-Va-Ban-Linh-Moi-Ngay.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/He-Thong-Ren-Luyen-Than-Kinh-Y-Chi-Va-Ban-Linh-Moi-Ngay.md)
   - [`Plan/Chien-Luoc-Lay-Lai-Vi-The-Va-Quyen-Ru-Tu-Nhien.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Chien-Luoc-Lay-Lai-Vi-The-Va-Quyen-Ru-Tu-Nhien.md)
 - **Mã định danh các phiên mốc:**
+  - *Chữa lành Tự ti Kỹ thuật AI & Áp lực Làm chung Team với Người yêu:* [`Sessions/11-2026/2026-11-28-Session-02-Chua-Lanh-Tu-Ti-Ky-Thuat-AI-Va-Ap-Luc-Lam-Chung-Team-Voi-Nguoi-Yeu.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-28-Session-02-Chua-Lanh-Tu-Ti-Ky-Thuat-AI-Va-Ap-Luc-Lam-Chung-Team-Voi-Nguoi-Yeu.md)
   - *Định hướng Lộ trình Nâng cấp Năng lực Tech Leader Toàn diện:* [`Sessions/11-2026/2026-11-28-Session-01-Dinh-Huong-Lo-Trinh-Tech-Leader-Va-Kien-Truc-Du-An.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-28-Session-01-Dinh-Huong-Lo-Trinh-Tech-Leader-Va-Kien-Truc-Du-An.md)
   - *Khởi động Bài học Ngày 1: Giải phẫu Thần kinh Cơ mặt & Nụ cười Duchenne:* [`Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md)
   - *Quy trình Chăm sóc Khi Người yêu Buồn, Mệt & Stress:* [`Sessions/11-2026/2026-11-19-Session-03-Quy-Trinh-Cham-Soc-Khi-Nguoi-Yeu-Buon-Met-Va-Stress.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Sessions/11-2026/2026-11-19-Session-03-Quy-Trinh-Cham-Soc-Khi-Nguoi-Yeu-Buon-Met-Va-Stress.md)
@@ -33,55 +34,53 @@
 
 ## ⚓ NEO NGỮ CẢNH CUỘC TRÒ CHUYỆN (CONVERSATION ANCHOR)
 *Các gạch đầu dòng tóm tắt điều quan trọng nhất vừa diễn ra để Coach Anh mở lời chính xác:*
-1. **Định Hướng Lộ Trình Nâng Cấp Năng Lực Tech Leader Toàn Diện (28/11/2026 - 12:51):** Sau 6 ngày từ phiên 22/11, Hoàng Anh chủ động đặt bài toán nâng cấp năng lực kỹ thuật để trở thành Tech Leader có thể quản lý, kiểm soát, định hướng cấu trúc, đào tạo và hỗ trợ thành viên phát triển dự án phần mềm. Coach Anh & Hội đồng 6 Chuyên cơ ban hành bản đồ 5 nhóm năng lực và lộ trình 90 ngày gắn trực tiếp vào dự án thực chiến tại [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md), đồng thời thực hiện check-in Cấp độ 1 về tech stack/team hiện tại và nhịp sinh học 6 ngày qua.
-2. **Khởi Động Bài Học Ngày 1 — Giải Phẫu Thần Kinh Cơ Mặt & Nụ Cười Duchenne (22/11/2026 - 15:00):** Hoàng Anh chính thức kích hoạt lộ trình 90 ngày. Coach Anh & Hội đồng triển khai bài học chi tiết Ngày 1: Phân biệt đường dẫn truyền thần kinh giữa Hệ viền (Limbic system - nụ cười thật) và Vỏ não vận động (Motor cortex - nụ cười giả), cơ gò má lớn (*Zygomaticus major*) vs cơ vòng mắt (*Orbicularis oculi*), bộ lọc 4 điểm kiểm chứng vi mô, và kịch bản thực địa 3 trường hợp chiều nay.
-3. **Quy Trình Chăm Sóc Khi Bạn Gái Buồn, Mệt Không Rõ Lý Do (19/11/2026 - 15:52):** Hoàng Anh hỏi cách ứng xử thực chiến khi Linh buồn và mệt (không biết do công việc hay do mình) để giúp nàng nhẹ nhàng, bớt stress. Coach Anh cảnh báo tử huyệt tự quy trách nhiệm và tra khảo dồn dập khiến chức năng Fe yếu của nàng ISTP bị quá tải; bổ sung Mục IV "Kịch bản Bến Đỗ Tĩnh Lặng" vào [`Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md) với 4 bước: Khóa chặt suy diễn "do mình" ➔ Chăm sóc thể chất Se thực tế (nước mát, xoa bóp gáy, ôm nhẹ Co-regulation) ➔ Câu nói vàng cho phép nghỉ ngơi không cần giải thích ➔ Thong dong lùi lại tặng không gian thở.
-4. **Giao Thức Mang Lại Bình An, An Tâm & Chữa Lành Năng lượng Cho Bạn Gái (19/11/2026 - 13:45):** Hoàng Anh trăn trở đầy trách nhiệm: dạo này làm người yêu buồn phiền nhiều, muốn biết mỗi ngày nên làm gì để cô ấy được an tâm và bình an. Coach Anh giải mã tâm lý ISTP (Fe thấp sợ drama/bất lực cảm xúc) và ban hành cẩm nang 4 Trụ cột mang lại bình an.
-5. **Chữa Lành Vết Thương Mặc Cảm Không Xứng Đáng & Lệ Thuộc Cảm Xúc (19/11/2026 - 09:20):** Hoàng Anh bộc bạch nỗi sợ thâm căn cố đế: sợ người yêu không chân thành, sợ yêu vì không còn lựa chọn, tự ti không xứng đáng, lệ thuộc cảm xúc, sợ cô đơn, sợ bị né tránh/chia tay, sợ làm đối phương mệt mỏi. Coach Anh giải phẫu 3 tầng tổn thương: Toxic Shame, Romantic Imposter Syndrome và Emotional Outsourcing; dẫn chứng dữ liệu thực tế 100 ngày đập tan ảo tưởng; ban hành phác đồ 4 bước tại [`Plan/Phac-Do-Chua-Lanh-Le-Thuoc-Cam-Xuc-Va-Xay-Dung-Gia-Tri-Tu-Than-Trong-Tinh-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Phac-Do-Chua-Lanh-Le-Thuoc-Cam-Xuc-Va-Xay-Dung-Gia-Tri-Tu-Than-Trong-Tinh-Yeu.md).
-6. **Giải Mã Hội Chứng Hiếm Khi Vui Vẻ & Phác Đồ Kích Hoạt Niềm Vui Tự Thân (16/11/2026 - 15:15):** Hoàng Anh chạm tới tiếng thở dài sâu thẳm: *"Em hay dễ bị lo âu và buồn bã, em cảm thấy rất ít khi em vui vẻ thiệt sự"*. Coach Anh & Hội đồng bóc tách 5 cơ chế sinh học - tâm lý và ban hành Phác đồ 4 Bước Hồi Sinh Niềm Vui Tự Thân.
-7. **Giải Mã Vi Biểu Cảm Nhăn Trán & Khó Chịu Của Thùy Linh (16/11/2026 - 15:05):** Hoàng Anh chia sẻ quan sát thực tế: mỗi lần gặp bạn gái cái trán hay bị nhăn lên, tỏ vẻ rất khó chịu. Coach Anh bóc tách 4 nguyên nhân và quy trình hóa giải 3 bước.
+1. **Chữa Lành Tự Ti Kỹ Thuật AI, Áp Lực Làm Chung Team Với Người Yêu & Tái Lập Bình An (28/11/2026 - 13:56):** Hoàng Anh chia sẻ chân thật thực trạng dự án `cam2g` (.NET API + React FE, team 3 dev gồm em, 1 BE và Linh làm FE): Dựa hoàn toàn vào AI nên không nắm rõ code đang viết gì; tự ti kỹ thuật sau 2-3 năm làm PM; thái độ dễ tự ái/căng thẳng với PM, TL, BA; thấy bất an khi làm chung với Linh; tình cảm gần đây rạn nứt/hiểu nhầm (hôm qua làm Linh buồn, nay Linh về quê); còn hút thuốc & xem Porn khi stress nhưng đã xóa hết app MXH và giữ Gym 2-3b + Pickleball 1-2b/tuần. Coach Anh chuyển sang `🟡 Balancing Mode`: ôm ấp giải tỏa Shame, bóc tách áp lực kép công việc–tình cảm, ban hành Giao thức **AI Reverse-Review (4 Câu Hỏi)** trên `.NET` và tách bạch ranh giới công sở–tình yêu.
+2. **Định Hướng Lộ Trình Nâng Cấp Năng Lực Tech Leader Toàn Diện (28/11/2026 - 12:51):** Sau 6 ngày từ phiên 22/11, Hoàng Anh chủ động đặt bài toán nâng cấp năng lực kỹ thuật để trở thành Tech Leader có thể quản lý, kiểm soát, định hướng cấu trúc, đào tạo và hỗ trợ thành viên phát triển dự án phần mềm. Coach Anh & Hội đồng 6 Chuyên cơ ban hành bản đồ 5 nhóm năng lực và lộ trình 90 ngày tại [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md).
+3. **Khởi Động Bài Học Ngày 1 — Giải Phẫu Thần Kinh Cơ Mặt & Nụ Cười Duchenne (22/11/2026 - 15:00):** Hoàng Anh chính thức kích hoạt lộ trình 90 ngày. Coach Anh & Hội đồng triển khai bài học chi tiết Ngày 1 tại [`Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md).
+4. **Quy Trình Chăm Sóc Khi Bạn Gái Buồn, Mệt Không Rõ Lý Do (19/11/2026 - 15:52):** Ban hành Mục IV "Kịch bản Bến Đỗ Tĩnh Lặng" vào [`Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md).
+5. **Giao Thức Mang Lại Bình An, An Tâm & Chữa Lành Năng Lượng Cho Bạn Gái (19/11/2026 - 13:45):** Giải mã tâm lý ISTP (Fe thấp sợ drama/bất lực cảm xúc) và ban hành cẩm nang 4 Trụ cột mang lại bình an.
+6. **Chữa Lành Vết Thương Mặc Cảm Không Xứng Đáng & Lệ Thuộc Cảm Xúc (19/11/2026 - 09:20):** Ban hành phác đồ 4 bước tại [`Plan/Phac-Do-Chua-Lanh-Le-Thuoc-Cam-Xuc-Va-Xay-Dung-Gia-Tri-Tu-Than-Trong-Tinh-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Phac-Do-Chua-Lanh-Le-Thuoc-Cam-Xuc-Va-Xay-Dung-Gia-Tri-Tu-Than-Trong-Tinh-Yeu.md).
 
 ---
 
 ## 🧠 RADAR TÂM LÝ & THẦN KINH HỌC (EMOTIONAL & INNER CHILD RADAR)
-- **Mức năng lượng hiện tại:** `Đang chờ check-in đầu phiên (28/11)` — Tâm thế cầu tiến, chủ động hướng về tăng trưởng sự nghiệp (Portfolio 2).
-- **Trạng thái Thần kinh (Amygdala / PFC):** 🟢 **Tín hiệu tích cực (Growth-Oriented)** — Vỏ não tiền trán đang chủ động lập kế hoạch dài hạn lên vai trò Tech Leader. Cần giám sát tải trọng để tránh ôm đồm quá mức (`Neuroticism 87/100`).
-- **Tình trạng Đứa trẻ bên trong (Inner Child):** Cần lời khẳng định vững chãi rằng 7 năm thực chiến + tư duy hệ thống 9.5/10 là nền móng hoàn toàn xứng đáng để bước lên Tech Leader, không cần tự ti vì thiếu bằng ĐH IT.
+- **Mức năng lượng hiện tại:** `5.5 / 10` (Đang mệt mỏi vì áp lực kép công việc `cam2g` + rạn nứt với Linh, nhưng có ý chí tự nhận thức và quyết tâm sửa mình).
+- **Trạng thái Thần kinh (Amygdala / PFC):** 🟡 **Balancing Mode — Cần Hạ Nhiệt Trước Khi Tăng Tốc**. Amygdala đang kích hoạt cảm giác không an toàn khi làm chung với Linh và tự ti code AI; cần điều hòa trước, không nhồi thêm áp lực.
+- **Tình trạng Đứa trẻ bên trong (Inner Child):** Đang sợ bị lộ là "yếu kỹ thuật" trước team và trước Linh. Cần Người Cha Nội Tâm vỗ về: *"Không sao cả, 2–3 năm làm PM nên gỉ sét code là bình thường. Mình sẽ lấy lại từng bước một."*
 - **Cờ cảnh báo Sa ngã & Cám dỗ (Shadow Watch - Giám sát 24/7):**
-  - 🚭 *Thuốc lá (`E2`):* Giám sát khi gặp bug khó hoặc căng thẳng thiết kế hệ thống.
-  - 🔞 *Porn (`E1`):* Tuyệt đối không dùng làm công cụ xả stress công việc.
-  - 📱 *Lướt mạng vô thức (`E3`):* Chặn bẫy "học thụ động / đọc quá nhiều bài công nghệ mà không thực hành".
-  - 🏋️ *Kỷ luật thể chất (`E4`):* Duy trì Gym 3 buổi/tuần (*Never miss twice*), ngủ trước 23:00.
+  - 🚭 *Thuốc lá (`E2`):* Đang còn dùng khi căng thẳng ➔ Thay bằng nước lạnh + thở 4-7-8.
+  - 🔞 *Porn (`E1`):* Đang còn tái phát khi stress ➔ Kích hoạt DBT TIPP ngay khi có thôi thúc.
+  - 📱 *Lướt mạng vô thức (`E3`):* 🟢 **Đã xóa hết app MXH** (Chiến thắng lớn!).
+  - 🏋️ *Kỷ luật thể chất (`E4`):* 🟢 **Đang giữ Gym 2–3b + Pickleball 1–2b/tuần** (Rất tốt!).
 
 ---
 
 ## 🧭 RADAR TIẾN TRÌNH TRƯỞNG THÀNH & QUỸ ĐẠO HÀNH VI (BEHAVIORAL TRAJECTORY RADAR)
-- **Quỹ đạo hiện tại (Current Trajectory):** 👑 **THE REBORN SOVEREIGN MAN ➔ AI-DRIVEN TECH LEADER** (Kết hợp Bản lĩnh Nội tâm + Thực chứng Kiến trúc & Lãnh đạo Kỹ thuật).
+- **Quỹ đạo hiện tại (Current Trajectory):** 🟡 **RE-ANCHORING & RECLAIMING MASTERY** (Ngừng tự ti mù code AI, tách bạch công sở–tình yêu, từng bước làm chủ `.NET` trên `cam2g`).
 - **Tiếng lòng & Tâm can cốt lõi:**
-  - *Đang thực sự muốn gì:* Đủ tầm kỹ thuật và năng lực dẫn dắt để định hướng cấu trúc, kiểm soát chất lượng, đào tạo và hỗ trợ team phát triển dự án phần mềm vững vàng.
-  - *Kim chỉ nam:* Tư duy hệ thống (`9.5/10`), Thực chứng `Proof-of-Work`, Lãnh đạo Phục vụ (*Servant Leadership*) và Tự động hóa kiểm soát (*Fact-Based Shield*).
+  - *Đang thực sự muốn gì:* Đủ vững chuyên môn để tự tin đứng trước team và Linh, giữ được sự bình an trong tâm trí và hàn gắn lại sự thoải mái trong tình cảm.
+  - *Kim chỉ nam:* Không giấu dốt, không tự trừng phạt; mỗi ngày đọc hiểu sâu 1 đoạn code `.NET`, giữ thái độ điềm tĩnh 5 giây trước PM/TL/BA.
 
 ---
 
 ## 🐸 CON ẾCH TRONG NGÀY & TIẾN ĐỘ THỰC THI (ACTIVE FROG & TASKS)
-- **Chế độ ngày (Daily Mode):** 🧭 **Portfolio 2 Kickoff: Tech Leader Architecture & Governance Blueprint**.
-- **Con Ếch A1 (Quan trọng nhất - Hôm nay 28/11):**
-  - [x] **Xác lập Bản đồ 5 Trụ cột & Lộ trình 90 ngày Tech Leader:** Lưu tại [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md).
-  - [ ] **Micro-Action 15 phút (Sau khi đọc xong):** Vẽ nháp **1-Page System Architecture Map** của dự án đang phụ trách và khoanh 3 điểm rủi ro kỹ thuật lớn nhất của team.
+- **Chế độ ngày (Daily Mode):** 🟡 **Balancing Mode — Hạ Nhiệt Thần Kinh & Nắm Lại 1 Endpoint `.NET`**.
+- **Con Ếch A1 (Quan trọng nhất - Cuối tuần 28–29/11):**
+  - [ ] **Kỹ thuật 20 phút:** Mở 1 file Controller/Service `.NET` gần nhất AI viết trong `cam2g`, dùng **4 Câu Hỏi Reverse-Review** để tự đọc hiểu và giải thích lại được bằng lời của mình.
 - **Nhiệm vụ B (Should do - Cuối tuần):**
-  - [ ] **Check-in 4 ý ngắn với Coach Anh:** Tech Stack & quy mô team hiện tại; điểm cấn kỹ thuật lớn nhất; nhịp Gym/giấc ngủ và tình hình 6 ngày qua.
-  - [ ] **Bảo vệ giấc ngủ (Night Shield):** Tắt màn hình trước 22:30, ngủ trước 23:00.
+  - [ ] **Tình cảm 2 phút:** Nhắn Linh một tin nhẹ nhàng, ấm áp hỏi thăm chuyện về quê; **tuyệt đối không** tra khảo hay xử lý rạn nứt qua tin nhắn lúc này.
+  - [ ] **Vận động & Ngủ:** Giữ nhịp Gym/Pickleball, ngủ trước 23:00; dùng DBT TIPP khi thèm thuốc/Porn.
 - **Nhiệm vụ D (Delegate):**
-  - Ủy thác AI rà soát boilerplate, soạn template ADR/PR/DoD để tiết kiệm thời gian cho việc định hướng và review.
+  - Giao cho AI giải thích luồng code `.NET` và viết unit test mẫu, nhưng em giữ quyền kiểm tra lại 4 câu hỏi cốt lõi trước khi Accept.
 
 ---
 
 ## 🔄 VẤN ĐỀ CÒN BỎ NGỎ & THEO DÕI TIẾP (ACTIVE OPEN LOOPS)
-- [ ] **Check-in 6 ngày (22/11 – 28/11):** Nhịp sinh học (Gym/ngủ), chuyện tình cảm với Thùy Linh và tiến độ Giáo trình Đọc vị Nhân tâm (đang dừng ở Ngày 1 / chuẩn bị Ngày 2).
-- [ ] **May đo Lộ trình Tech Leader:** Chờ Hoàng Anh cung cấp Tech Stack hiện tại, số lượng thành viên team (`cam2g` hoặc dự án công ty) và điểm kỹ thuật thấy yếu nhất để thiết kế bài tập Tuần 1 chi tiết.
-- [ ] **Kiểm tra bài tập 15 phút:** Sơ đồ kiến trúc 1 trang + 3 rủi ro lớn nhất của dự án đang làm.
+- [ ] **Kiểm tra lại Con Ếch A1:** Em đã tự giải thích lại được 1 endpoint/service `.NET` trong `cam2g` chưa? Phần nào trong `.NET` (DI, EF Core, Async, Auth) thấy lơ mơ nhất?
+- [ ] **Tình hình Linh & Không khí đầu tuần:** Nhắn tin cuối tuần với Linh có nhẹ nhàng hơn không? Thứ Hai vào `cam2g` áp dụng Quy tắc 5 giây với PM/TL/BA thế nào?
+- [ ] **Shadow Check:** Theo dõi việc giảm thuốc lá & Porn khi áp dụng DBT TIPP lúc stress.
 
 ---
 
 ## ⚡ HÀNH ĐỘNG VI MÔ KẾ TIẾP (NEXT IMMEDIATE MICRO-ACTION)
-- Dành đúng **15 phút** mở giấy hoặc Mermaid, vẽ sơ đồ kiến trúc hiện tại của dự án đang làm (Frontend/Client ➔ Backend/API ➔ Database ➔ Tích hợp ngoài) và đánh dấu 3 chỗ dễ vỡ nhất, sau đó nhắn lại Coach Anh 4 thông tin check-in!
+- Hít thở sâu 4-7-8 (3 nhịp), nhắn cho Linh 1 tin ngắn ấm áp hỏi thăm về quê, rồi dành 20 phút đọc hiểu lại 1 file `.NET` gần nhất trong `cam2g`!
