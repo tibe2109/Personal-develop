@@ -86,8 +86,32 @@ E2E-SaaS/
 3. Không hardcode secret/key trong code.
 4. Chạy build xanh và test thử ít nhất 1 happy-path + 1 lỗi phân quyền (401/403).
 
+#### 🤖 Prompt Mẫu Cho Bước 1 (Dùng trong thư mục rỗng `D:\Solution\E2E-SaaS`):
+```markdown
+Đóng vai Senior .NET Solution Architect. Hãy giúp tôi khởi tạo khung dự án **E2E-SaaS** theo kiến trúc Modular Monolith sạch sẽ, tối giản (không cài thừa thư viện chưa dùng).
+
+Yêu cầu kỹ thuật:
+1. Tạo Solution `.NET 8` gồm 4 project trong `src/`:
+   - `E2E.Domain` (Class Library - không phụ thuộc thư viện ngoài)
+   - `E2E.Application` (Class Library - tham chiếu `E2E.Domain`)
+   - `E2E.Infrastructure` (Class Library - tham chiếu `E2E.Application`)
+   - `E2E.Api` (ASP.NET Core Web API - tham chiếu `E2E.Application` và `E2E.Infrastructure`, có endpoint `GET /health` trả về 200 OK)
+2. Tạo thư mục `web/` khởi tạo React + TypeScript bằng Vite (chỉ tạo khung cơ bản).
+3. Tạo 2 file tài liệu trong `docs/`:
+   - `docs/DoD.md`: Ghi rõ 4 tiêu chuẩn Definition of Done (API Contract/Validation, Check OwnerId từ JWT chống IDOR, Không hardcode Secrets, Build xanh + test happy-path & 401/403).
+   - `docs/architecture-c4.md`: Vẽ sơ đồ Mermaid mô tả luồng 3 tầng (Control Plane -> Orchestration Queue -> Isolated Docker Playwright Runner).
+4. Tạo `.gitignore` chuẩn cho .NET + Node/React (chặn `appsettings.Development.json`, `.env`, `bin/`, `obj/`, `node_modules/`).
+
+Sau khi tạo xong, hãy:
+- Chạy `dotnet build` để xác nhận project build xanh 100%.
+- Giải thích ngắn gọn bằng tiếng Việt vai trò của từng project (`Domain`, `Application`, `Infrastructure`, `Api`) và vì sao `Domain` không được phép tham chiếu `Infrastructure`.
+- Đặt cho tôi 1 câu hỏi kiểm tra để chắc chắn tôi hiểu cấu trúc vừa tạo.
+```
+
+---
+
 ### Bước 2 (10 phút): Thiết Kế 4 Bảng Lõi Phase 1 (Database Schema)
-Viết 4 Entity đầu tiên trong `E2E.Domain`:
+Viết các Entity đầu tiên trong `E2E.Domain`:
 1. **`Projects`**: `Id`, `OwnerId` *(bắt buộc cho phân quyền)*, `Name`, `TargetBaseUrl`, `EnvironmentType` (`Dev`/`Staging`), `CreatedAt`.
 2. **`TestAccounts`** *(Ma trận phân quyền test)*: `Id`, `ProjectId`, `RoleName` (`Admin`, `User`, `Viewer`), `Username`, `EncryptedPassword` *(mã hóa trước khi lưu)*, `TenantIdentifier`.
 3. **`PrdDocuments`**: `Id`, `ProjectId`, `FileName`, `S3ObjectKey`, `Version`, `Status` (`Uploaded`, `Analyzed`), `CreatedAt`.
@@ -95,15 +119,51 @@ Viết 4 Entity đầu tiên trong `E2E.Domain`:
    - `TestSessions`: `Id`, `ProjectId`, `PrdDocumentId`, `CurrentStep` (`01_Requirements`..`10_Report`), `Status` (`Running`, `WaitingClarification`, `Completed`, `Failed`).
    - `ClarificationQuestions`: `Id`, `TestSessionId`, `QuestionText`, `AmbiguitySeverity` (`High`/`Medium`), `UserAnswer`, `IsResolved`.
 
+#### 🤖 Prompt Mẫu Cho Bước 2 (Tạo Domain Entities & Quy Chuẩn Chống IDOR):
+```markdown
+Đóng vai Senior .NET Tech Lead. Dựa trên cấu trúc `E2E-SaaS` vừa tạo, hãy viết các Entity cốt lõi cho Phase 1 trong `E2E.Domain/Entities/` và cấu hình EF Core cơ bản trong `E2E.Infrastructure`:
+
+1. Tạo các Entity với Encapsulation sạch sẽ (private set, constructor hoặc factory method validate đầu vào, không để public set tùy tiện):
+   - `Project` (`Id`, `OwnerId`, `Name`, `TargetBaseUrl`, `EnvironmentType` enum: Dev/Staging, `CreatedAt`)
+   - `TestAccount` (`Id`, `ProjectId`, `RoleName`, `Username`, `EncryptedPassword`, `TenantIdentifier`)
+   - `PrdDocument` (`Id`, `ProjectId`, `FileName`, `S3ObjectKey`, `Version`, `Status` enum, `CreatedAt`)
+   - `TestSession` (`Id`, `ProjectId`, `PrdDocumentId`, `CurrentStep` enum, `Status` enum: Running/WaitingClarification/Completed/Failed, `CreatedAt`)
+   - `ClarificationQuestion` (`Id`, `TestSessionId`, `QuestionText`, `Severity` enum: High/Medium, `UserAnswer`, `IsResolved`)
+
+2. Trong `E2E.Infrastructure/Persistence/AppDbContext.cs`:
+   - Cấu hình quan hệ khóa ngoại (Foreign Keys) và Index cho `Project.OwnerId` và `TestSession.ProjectId`.
+   - Tuyệt đối KHÔNG hardcode Connection String trong `AppDbContext` hay `appsettings.json` (dùng cấu hình qua `IConfiguration` / User Secrets).
+
+3. Tạo thêm 1 mẫu `ProjectRepository` minh họa cách query có kiểm tra `OwnerId` lấy từ `ICurrentUserService` (lấy từ JWT Claims) để chống lỗ hổng IDOR.
+
+Sau khi viết xong, hãy:
+- Chạy `dotnet build` xác nhận không có lỗi.
+- Giải thích bằng tiếng Việt: (a) Vì sao `EncryptedPassword` không được lưu plain-text, (b) `OwnerId` và Index giúp gì cho bảo mật và hiệu năng, (c) Đặt 1 câu hỏi kiểm tra ngược về cách chặn IDOR trong `.NET`.
+```
+
+---
+
 ### Bước 3 (10 phút — Áp Dụng Thẳng Vào `cam2g` Ngày Mai)
 Mở đúng **1 Controller** trong repo `cam2g` hiện tại của em và tự kiểm tra 2 câu hỏi:
 1. Các endpoint `GET / PUT / DELETE` có đang kiểm tra `UserId / Role / Đơn vị` từ JWT Token không, hay chỉ lấy thẳng theo `id` truyền từ client?
 2. Các chuỗi kết nối DB hoặc API key đang nằm ở đâu, có bị đẩy nhầm lên Git không?
 
+#### 🤖 Prompt Mẫu Cho Bước 3 (Kiểm Toán Bảo Mật & Phân Quyền Trên `cam2g`):
+```markdown
+Đóng vai Senior .NET Security Auditor (chuyên kiểm tra theo chuẩn OWASP Top 10 & Principle of Least Privilege).
+
+Hãy kiểm tra file Controller và Service `.NET` dưới đây (thuộc dự án nội bộ, đã ẩn danh thông tin nhạy cảm) theo đúng 4 tiêu chí sau và trình bày ngắn gọn bằng tiếng Việt:
+
+1. **Kiểm tra lỗ hổng IDOR / Broken Access Control:** Có endpoint nào nhận `id` từ Route/Query/Body rồi truy vấn thẳng DB mà KHÔNG đối chiếu với `UserId / Role / Đơn vị` lấy từ JWT Claims không? Nếu có, chỉ rõ tên hàm/dòng code và viết giúp tôi 3-5 dòng code kiểm tra quyền an toàn.
+2. **Kiểm tra Over-posting / Lộ dữ liệu:** Endpoint có trả về thẳng Entity DB hoặc nhận thẳng Entity DB làm input (thay vì DTO) dẫn đến lộ trường nhạy cảm hoặc cho phép sửa nhầm trường không?
+3. **Kiểm tra Secrets & Logging:** Có chỗ nào hardcode password/key/connection string hoặc ghi log chứa token/mật khẩu/thông tin nhạy cảm không?
+4. **Tóm tắt 1 điểm tôi cần hiểu nhất** trong file này để tự tin giải thích lại nếu Tech Lead hoặc đồng nghiệp hỏi trong buổi review.
+```
+
 ---
 
 ## ⚡ CHECKLIST HOÀN THÀNH BÀI HỌC 01
 - [ ] Trả lời đúng 3 câu `PSM I` và 2 câu `AWS SAA-C03` ở trên.
-- [ ] Tạo xong cây thư mục `E2E-SaaS` + file `docs/DoD.md`.
-- [ ] Tạo xong 4 file Entity C# cơ bản trong `E2E.Domain` (có `OwnerId / ProjectId`).
-- [ ] Kiểm tra 1 Controller phân quyền trong `cam2g` bằng mắt thường.
+- [ ] Chạy Prompt Bước 1 tạo xong khung `E2E-SaaS` + `docs/DoD.md` + `dotnet build` xanh.
+- [ ] Chạy Prompt Bước 2 tạo xong 5 Entity cốt lõi trong `E2E.Domain` + `AppDbContext` + chống IDOR.
+- [ ] Chạy Prompt Bước 3 kiểm tra 1 Controller thực tế trong `cam2g`.
