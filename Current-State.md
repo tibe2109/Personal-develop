@@ -8,6 +8,7 @@
 - **Thời gian cập nhật:** `2026-11-29 07:36:00 +07:00` (Sáng Chủ Nhật)
 - **Thiết bị & Môi trường:** `Windows PC` — Branch: `main`
 - **Tài liệu chiến lược trọng yếu vừa ban hành:**
+  - [`Plan/Kien-Truc-SaaS-E2E-AI-Playwright-Product.md`](file:///d:/Solution/Person-develop/Plan/Kien-Truc-SaaS-E2E-AI-Playwright-Product.md)
   - [`Plan/Lo-Trinh-Chi-Tiet-Ngay-PSM-I-Va-AWS-SAA-C03.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Chi-Tiet-Ngay-PSM-I-Va-AWS-SAA-C03.md)
   - [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md)
   - [`Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md)
