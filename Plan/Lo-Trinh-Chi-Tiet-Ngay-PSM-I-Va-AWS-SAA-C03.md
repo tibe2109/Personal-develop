@@ -1,8 +1,19 @@
-# 🎯 KẾ HOẠCH CHI TIẾT TỪNG NGÀY: CHINH PHỤC `PSM I` & `AWS SAA-C03`
-> **Dành riêng cho:** Hoàng Anh (`tibe2109`) — 7 năm IT (2-3 năm PM, hiện làm `.NET` `cam2g`), Tiếng Anh đọc hiểu còn hạn chế, quỹ thời gian **60–75 phút/sáng** (`Morning Shield`).  
-> **Nguyên tắc thực tế (`Radical Pragmatism`):** Từ `29/11/2026` đến `31/12/2026` chỉ còn **32 ngày**.  
-> - **Mục tiêu 1 (`PSM I`):** **HOÀN TOÀN KHẢ THI ĐỖ TRONG NĂM 2026** (30 ngày: `29/11 – 28/12/2026`).  
-> - **Mục tiêu 2 (`AWS SAA-C03`):** Không ép thi cùng lúc trong tháng 12 để tránh đốt \$150 và sập nguồn thần kinh; chạy lộ trình **56 ngày (8 tuần)** ngay sau khi xong `PSM I` (`01/2027 – 02/2027`). *(Nếu có nền tảng AWS sẵn và tăng giờ học cuối tuần, có thể rút xuống 6 tuần).*
+# 🎯 KẾ HOẠCH CHI TIẾT: SONG HÀNH `PSM I` & `AWS SAA-C03` GẮN THỰC CHIẾN `CAM2G`
+> **Dành riêng cho:** Hoàng Anh (`tibe2109`) — 7 năm IT (2-3 năm PM, hiện làm `.NET` `cam2g` + React FE với Linh), Tiếng Anh đọc hiểu còn hạn chế, quỹ thời gian **60–75 phút/sáng** (`Morning Shield`).  
+> **Chiến lược đã chốt (`29/11/2026`):** Học **song song cả 2 mạch** theo nhịp bền vững để **áp dụng ngay vào `cam2g` và team mỗi ngày**, không ép thi cấp tốc gây sập nguồn.  
+> - **Mục tiêu thi `PSM I`:** Cuối **Tháng 01/2027** (~8 tuần học Thứ 3–5 + Thứ 7).  
+> - **Mục tiêu thi `AWS SAA-C03`:** Cuối **Tháng 03 – Đầu Tháng 04/2027** (~14–16 tuần học Thứ 2–4–6 + Thứ 7, bật `ESL +30`).
+
+---
+
+## 🚀 0. LỊCH SONG HÀNH 4 TUẦN ĐẦU TIÊN ("ĐAU ĐÂU CHỮA ĐÓ" TRÊN `CAM2G`)
+
+| Ngày trong tuần | Mạch Học (60–75 phút sáng) | Bài Học Ưu Tiên Trước Nhất | Áp Dụng Ngay Vào `cam2g` Trong Ngày |
+| :--- | :--- | :--- | :--- |
+| **Thứ 2 – 4 – 6** | **Kỹ thuật `.NET` + `AWS SAA-C03`**<br>*(30p giải phẫu code + 35p AWS)* | • **Tuần 1:** `IAM & Security` (Least Privilege, Auth, Secrets).<br>• **Tuần 2:** `S3 & Presigned URL` (Lưu trữ ảnh/file).<br>• **Tuần 3:** `RDS, Indexing & Redis Caching`.<br>• **Tuần 4:** `VPC Networking & SQS/Async Worker`. | • Soi lại `[Authorize]`, JWT, chống IDOR & giấu secrets trong `.NET`.<br>• Thiết kế API upload/xem ảnh khảo sát mượt cho FE của Linh.<br>• Tối ưu EF Core N+1 query, Index SQL & tác vụ nền. |
+| **Thứ 3 – 5** | **Quản trị `PSM I` + Giao tiếp Team**<br>*(35p Scrum + 30p áp dụng)* | • **Tuần 1:** Vai trò Team & *Empiricism* (Minh bạch – Thanh tra – Thích nghi).<br>• **Tuần 2:** *Definition of Done (DoD)* & *Refinement*.<br>• **Tuần 3:** *Sprint Planning*, *Daily Scrum* & chặn Scope Creep.<br>• **Tuần 4:** *Sprint Review*, *Retrospective* & *EBM*. | • Phân rõ vai trò BA/PM vs Dev/TL để hết tự ái vô cớ.<br>• Chốt **API Contract** rõ với Linh (FE) & BA trước khi code.<br>• Thương lượng lại task phát sinh bằng dữ liệu thay vì im lặng ấm ức. |
+| **Thứ 7** | **Tổng hợp & Thực hành (60p)** | Làm 15–20 câu quiz + Vẽ sơ đồ 1 luồng của `cam2g`. | Tự tin nắm toàn bộ luồng dữ liệu dự án. |
+| **Chủ Nhật** | **Phục hồi & Kết nối** | Nghỉ học kỹ thuật, Gym/Pickleball, dành thời gian bình an cho Linh. | Bảo vệ thần kinh & giữ năng lượng cả tuần. |
 
 ---
 

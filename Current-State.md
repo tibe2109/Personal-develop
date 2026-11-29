@@ -65,14 +65,15 @@
 ---
 
 ## 🐸 CON ẾCH TRONG NGÀY & TIẾN ĐỘ THỰC THI (ACTIVE FROG & TASKS)
-- **Chế độ ngày (Daily Mode):** 🟡 **Balancing Mode — Hạ Nhiệt Thần Kinh & Nắm Lại 1 Endpoint `.NET`**.
-- **Con Ếch A1 (Quan trọng nhất - Cuối tuần 28–29/11):**
-  - [ ] **Kỹ thuật 20 phút:** Mở 1 file Controller/Service `.NET` gần nhất AI viết trong `cam2g`, dùng **4 Câu Hỏi Reverse-Review** để tự đọc hiểu và giải thích lại được bằng lời của mình.
+- **Chế độ ngày (Daily Mode):** 🟡 **Balancing & Dual-Track Applied Learning (`PSM I` + `AWS SAA-C03` gắn `cam2g`)**.
+- **Con Ếch A1 (Quan trọng nhất - Hôm nay Chủ Nhật 29/11):**
+  - [ ] **Kỹ thuật 20 phút:** Mở 1 file `.NET` liên quan đến **Phân quyền / Auth** hoặc **API chính** trong `cam2g`, dùng Prompt Giải phẫu Code để tự đọc hiểu và giải thích lại bằng lời của mình.
+  - [ ] **Chuẩn bị Thứ Hai (10 phút):** Tải *Scrum Guide 2020* (Anh–Việt) và đánh dấu lịch sáng mai `06:15` bắt đầu Tuần 1 Dual-Track (`Thứ 2-4-6: .NET + AWS IAM/Security` | `Thứ 3-5: PSM I Vai trò Team`).
 - **Nhiệm vụ B (Should do - Cuối tuần):**
-  - [ ] **Tình cảm 2 phút:** Nhắn Linh một tin nhẹ nhàng, ấm áp hỏi thăm chuyện về quê; **tuyệt đối không** tra khảo hay xử lý rạn nứt qua tin nhắn lúc này.
-  - [ ] **Vận động & Ngủ:** Giữ nhịp Gym/Pickleball, ngủ trước 23:00; dùng DBT TIPP khi thèm thuốc/Porn.
+  - [ ] **Tình cảm 2 phút:** Giữ nhắn tin nhẹ nhàng, ấm áp với Linh khi cô ấy đang ở quê; không nhắc chuyện căng thẳng.
+  - [ ] **Vận động & Ngủ:** Giữ nhịp Gym/Pickleball, ngủ trước 22:45 để sáng mai `06:00` dậy tỉnh táo; dùng DBT TIPP khi thèm thuốc/Porn.
 - **Nhiệm vụ D (Delegate):**
-  - Giao cho AI giải thích luồng code `.NET` và viết unit test mẫu, nhưng em giữ quyền kiểm tra lại 4 câu hỏi cốt lõi trước khi Accept.
+  - Giao cho AI giải thích luồng code `.NET` và dịch thuật ngữ AWS/Scrum, nhưng em giữ quyền kiểm tra lại bằng 4 câu hỏi cốt lõi trước khi Accept.
 
 ---
 
