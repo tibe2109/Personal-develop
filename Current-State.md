@@ -5,9 +5,10 @@
 ---
 
 ## 🕒 METADATA PHIÊN GẦN NHẤT (LAST SESSION METADATA)
-- **Thời gian cập nhật:** `2026-11-29 07:10:00 +07:00` (Sáng Chủ Nhật)
+- **Thời gian cập nhật:** `2026-11-29 07:36:00 +07:00` (Sáng Chủ Nhật)
 - **Thiết bị & Môi trường:** `Windows PC` — Branch: `main`
 - **Tài liệu chiến lược trọng yếu vừa ban hành:**
+  - [`Plan/Lo-Trinh-Chi-Tiet-Ngay-PSM-I-Va-AWS-SAA-C03.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Chi-Tiet-Ngay-PSM-I-Va-AWS-SAA-C03.md)
   - [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md)
   - [`Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md)
   - [`Plan/Phac-Do-Chua-Lanh-Le-Thuoc-Cam-Xuc-Va-Xay-Dung-Gia-Tri-Tu-Than-Trong-Tinh-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Phac-Do-Chua-Lanh-Le-Thuoc-Cam-Xuc-Va-Xay-Dung-Gia-Tri-Tu-Than-Trong-Tinh-Yeu.md)
