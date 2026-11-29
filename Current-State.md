@@ -5,7 +5,7 @@
 ---
 
 ## 🕒 METADATA PHIÊN GẦN NHẤT (LAST SESSION METADATA)
-- **Thời gian cập nhật:** `2026-11-28 13:56:00 +07:00` (Chiều Thứ Bảy)
+- **Thời gian cập nhật:** `2026-11-29 07:10:00 +07:00` (Sáng Chủ Nhật)
 - **Thiết bị & Môi trường:** `Windows PC` — Branch: `main`
 - **Tài liệu chiến lược trọng yếu vừa ban hành:**
   - [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md)
@@ -17,8 +17,8 @@
   - [`Plan/He-Thong-Ren-Luyen-Than-Kinh-Y-Chi-Va-Ban-Linh-Moi-Ngay.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/He-Thong-Ren-Luyen-Than-Kinh-Y-Chi-Va-Ban-Linh-Moi-Ngay.md)
   - [`Plan/Chien-Luoc-Lay-Lai-Vi-The-Va-Quyen-Ru-Tu-Nhien.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Chien-Luoc-Lay-Lai-Vi-The-Va-Quyen-Ru-Tu-Nhien.md)
 - **Mã định danh các phiên mốc:**
+  - *Phản biện Chiến lược Chứng chỉ CCAR-F / CCAR-P & Lịch học Sáng:* [`Sessions/11-2026/2026-11-29-Session-01-Phan-Bien-Chien-Luoc-Chung-Chi-CCAR-Va-Lich-Hoc-Sang.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-29-Session-01-Phan-Bien-Chien-Luoc-Chung-Chi-CCAR-Va-Lich-Hoc-Sang.md)
   - *Chữa lành Tự ti Kỹ thuật AI & Áp lực Làm chung Team với Người yêu:* [`Sessions/11-2026/2026-11-28-Session-02-Chua-Lanh-Tu-Ti-Ky-Thuat-AI-Va-Ap-Luc-Lam-Chung-Team-Voi-Nguoi-Yeu.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-28-Session-02-Chua-Lanh-Tu-Ti-Ky-Thuat-AI-Va-Ap-Luc-Lam-Chung-Team-Voi-Nguoi-Yeu.md)
-  - *Định hướng Lộ trình Nâng cấp Năng lực Tech Leader Toàn diện:* [`Sessions/11-2026/2026-11-28-Session-01-Dinh-Huong-Lo-Trinh-Tech-Leader-Va-Kien-Truc-Du-An.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-28-Session-01-Dinh-Huong-Lo-Trinh-Tech-Leader-Va-Kien-Truc-Du-An.md)
   - *Khởi động Bài học Ngày 1: Giải phẫu Thần kinh Cơ mặt & Nụ cười Duchenne:* [`Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md)
   - *Quy trình Chăm sóc Khi Người yêu Buồn, Mệt & Stress:* [`Sessions/11-2026/2026-11-19-Session-03-Quy-Trinh-Cham-Soc-Khi-Nguoi-Yeu-Buon-Met-Va-Stress.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Sessions/11-2026/2026-11-19-Session-03-Quy-Trinh-Cham-Soc-Khi-Nguoi-Yeu-Buon-Met-Va-Stress.md)
   - *Giao thức Mang lại Bình an, An tâm & Chữa lành Năng lượng cho Bạn gái:* [`Sessions/11-2026/2026-11-19-Session-02-Giao-Thuc-Mang-Lai-Binh-An-Va-Hoi-Sinh-Moi-Quan-He.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Sessions/11-2026/2026-11-19-Session-02-Giao-Thuc-Mang-Lai-Binh-An-Va-Hoi-Sinh-Moi-Quan-He.md)
