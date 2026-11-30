@@ -5,9 +5,10 @@
 ---
 
 ## 🕒 METADATA PHIÊN GẦN NHẤT (LAST SESSION METADATA)
-- **Thời gian cập nhật:** `2026-11-29 07:36:00 +07:00` (Sáng Chủ Nhật)
-- **Thiết bị & Môi trường:** `Windows PC` — Branch: `main`
+- **Thời gian cập nhật:** `2026-11-30 15:46:00 +07:00` (Chiều Thứ Hai)
+- **Thiết bị & Môi trường:** `Linux Workstation` — Branch: `main`
 - **Tài liệu chiến lược trọng yếu vừa ban hành:**
+  - [`Sessions/11-2026/2026-11-30-Session-01-Dinh-Vi-Huong-Di-Phu-Hop-INFP-Va-Than-Kinh-Nhay-Cam.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Sessions/11-2026/2026-11-30-Session-01-Dinh-Vi-Huong-Di-Phu-Hop-INFP-Va-Than-Kinh-Nhay-Cam.md)
   - [`Plan/Bai-Hoc-01-Khoi-Tao-SaaS-PSM-I-Va-AWS-IAM.md`](file:///d:/Solution/Person-develop/Plan/Bai-Hoc-01-Khoi-Tao-SaaS-PSM-I-Va-AWS-IAM.md)
   - [`Plan/Kien-Truc-SaaS-E2E-AI-Playwright-Product.md`](file:///d:/Solution/Person-develop/Plan/Kien-Truc-SaaS-E2E-AI-Playwright-Product.md)
   - [`Plan/Lo-Trinh-Chi-Tiet-Ngay-PSM-I-Va-AWS-SAA-C03.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Chi-Tiet-Ngay-PSM-I-Va-AWS-SAA-C03.md)
@@ -37,7 +38,9 @@
 
 ## ⚓ NEO NGỮ CẢNH CUỘC TRÒ CHUYỆN (CONVERSATION ANCHOR)
 *Các gạch đầu dòng tóm tắt điều quan trọng nhất vừa diễn ra để Coach Anh mở lời chính xác:*
-1. **Chữa Lành Tự Ti Kỹ Thuật AI, Áp Lực Làm Chung Team Với Người Yêu & Tái Lập Bình An (28/11/2026 - 13:56):** Hoàng Anh chia sẻ chân thật thực trạng dự án `cam2g` (.NET API + React FE, team 3 dev gồm em, 1 BE và Linh làm FE): Dựa hoàn toàn vào AI nên không nắm rõ code đang viết gì; tự ti kỹ thuật sau 2-3 năm làm PM; thái độ dễ tự ái/căng thẳng với PM, TL, BA; thấy bất an khi làm chung với Linh; tình cảm gần đây rạn nứt/hiểu nhầm (hôm qua làm Linh buồn, nay Linh về quê); còn hút thuốc & xem Porn khi stress nhưng đã xóa hết app MXH và giữ Gym 2-3b + Pickleball 1-2b/tuần. Coach Anh chuyển sang `🟡 Balancing Mode`: ôm ấp giải tỏa Shame, bóc tách áp lực kép công việc–tình cảm, ban hành Giao thức **AI Reverse-Review (4 Câu Hỏi)** trên `.NET` và tách bạch ranh giới công sở–tình yêu.
+1. **Định Vị Hướng Đi Phù Hợp Tính Cách INFP & Thần Kinh Nhạy Cảm (30/11/2026 - 15:46):** Chiều Thứ Hai, Hoàng Anh chia sẻ vẫn còn cảm giác mất định hướng tương lai, muốn tìm một hướng đi giúp mình trở nên giỏi, có giá trị nhất và hợp với hệ thần kinh nhạy cảm (`Neuroticism 87/100`). Coach Anh & Hội đồng 6 Chuyên cơ hạ nhiệt áp lực, chặn bẫy bỏ gốc 7 năm IT, và định vị ngách giao điểm vàng: **AI-Driven Solution & Quality Systems Architect** (biến sự nhạy cảm rủi ro, trí tưởng tượng kiến trúc, khả năng thấu cảm nghiệp vụ và sở trường AI Skills/Playwright thành lợi thế độc bản). Đặt 3 câu hỏi chẩn đoán để chốt bản đồ khớp thực tế nhất.
+2. **Phản Biện Chứng Chỉ CCAR-F / CCAR-P & Lịch Học Sáng (29/11/2026 - 07:10):** Sau phiên 28/11, Hoàng Anh sốt ruột muốn dậy sớm 2h/sáng cày cấp tốc CCAR-F, CCAR-P. Coach Anh kích hoạt Shiny Object Filter, chuyển sang Lộ trình Tuần Tự 3 Tầng và giữ Morning Shield 60–75 phút.
+3. **Chữa Lành Tự Ti Kỹ Thuật AI, Áp Lực Làm Chung Team Với Người Yêu & Tái Lập Bình An (28/11/2026 - 13:56):** Hoàng Anh chia sẻ chân thật thực trạng dự án `cam2g` (.NET API + React FE, team 3 dev gồm em, 1 BE và Linh làm FE): Dựa hoàn toàn vào AI nên không nắm rõ code đang viết gì; tự ti kỹ thuật sau 2-3 năm làm PM; thái độ dễ tự ái/căng thẳng với PM, TL, BA; thấy bất an khi làm chung với Linh; tình cảm gần đây rạn nứt/hiểu nhầm; còn hút thuốc & xem Porn khi stress nhưng đã xóa hết app MXH và giữ Gym 2-3b + Pickleball 1-2b/tuần. Coach Anh chuyển sang `🟡 Balancing Mode` và ban hành Giao thức **AI Reverse-Review (4 Câu Hỏi)** trên `.NET`.
 2. **Định Hướng Lộ Trình Nâng Cấp Năng Lực Tech Leader Toàn Diện (28/11/2026 - 12:51):** Sau 6 ngày từ phiên 22/11, Hoàng Anh chủ động đặt bài toán nâng cấp năng lực kỹ thuật để trở thành Tech Leader có thể quản lý, kiểm soát, định hướng cấu trúc, đào tạo và hỗ trợ thành viên phát triển dự án phần mềm. Coach Anh & Hội đồng 6 Chuyên cơ ban hành bản đồ 5 nhóm năng lực và lộ trình 90 ngày tại [`Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md`](file:///d:/Solution/Person-develop/Plan/Lo-Trinh-Nang-Cap-Nang-Luc-Tech-Leader-Toan-Dien.md).
 3. **Khởi Động Bài Học Ngày 1 — Giải Phẫu Thần Kinh Cơ Mặt & Nụ Cười Duchenne (22/11/2026 - 15:00):** Hoàng Anh chính thức kích hoạt lộ trình 90 ngày. Coach Anh & Hội đồng triển khai bài học chi tiết Ngày 1 tại [`Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md).
 4. **Quy Trình Chăm Sóc Khi Bạn Gái Buồn, Mệt Không Rõ Lý Do (19/11/2026 - 15:52):** Ban hành Mục IV "Kịch bản Bến Đỗ Tĩnh Lặng" vào [`Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Cam-Nang-Mang-Lai-Binh-An-Va-Tin-Cay-Cho-Nguoi-Yeu.md).
@@ -67,24 +70,23 @@
 ---
 
 ## 🐸 CON ẾCH TRONG NGÀY & TIẾN ĐỘ THỰC THI (ACTIVE FROG & TASKS)
-- **Chế độ ngày (Daily Mode):** 🟡 **Balancing & Dual-Track Applied Learning (`PSM I` + `AWS SAA-C03` gắn `cam2g`)**.
-- **Con Ếch A1 (Quan trọng nhất - Hôm nay Chủ Nhật 29/11):**
-  - [ ] **Kỹ thuật 20 phút:** Mở 1 file `.NET` liên quan đến **Phân quyền / Auth** hoặc **API chính** trong `cam2g`, dùng Prompt Giải phẫu Code để tự đọc hiểu và giải thích lại bằng lời của mình.
-  - [ ] **Chuẩn bị Thứ Hai (10 phút):** Tải *Scrum Guide 2020* (Anh–Việt) và đánh dấu lịch sáng mai `06:15` bắt đầu Tuần 1 Dual-Track (`Thứ 2-4-6: .NET + AWS IAM/Security` | `Thứ 3-5: PSM I Vai trò Team`).
-- **Nhiệm vụ B (Should do - Cuối tuần):**
-  - [ ] **Tình cảm 2 phút:** Giữ nhắn tin nhẹ nhàng, ấm áp với Linh khi cô ấy đang ở quê; không nhắc chuyện căng thẳng.
-  - [ ] **Vận động & Ngủ:** Giữ nhịp Gym/Pickleball, ngủ trước 22:45 để sáng mai `06:00` dậy tỉnh táo; dùng DBT TIPP khi thèm thuốc/Porn.
-- **Nhiệm vụ D (Delegate):**
-  - Giao cho AI giải thích luồng code `.NET` và dịch thuật ngữ AWS/Scrum, nhưng em giữ quyền kiểm tra lại bằng 4 câu hỏi cốt lõi trước khi Accept.
+- **Chế độ ngày (Daily Mode):** 🟡 **Balancing & Career Compass Calibration (`AI-Driven Solution & Quality Systems Architect` + `cam2g` Reverse-Review)**.
+- **Con Ếch A1 (Quan trọng nhất - Hôm nay Thứ Hai 30/11):**
+  - [ ] **Chẩn đoán 5 phút:** Trả lời thật 3 câu hỏi với Coach Anh về tác nhân gây hụt hẫng chiều nay tại `cam2g` và khoảnh khắc "vào Flow vs. rút kiệt năng lượng" trong 7 năm IT để chốt bản đồ nghề nghiệp chuẩn xác.
+  - [ ] **Kỹ thuật 20 phút (góc nhìn Kiến trúc):** Mở 1 luồng `.NET` trong `cam2g` và đọc hiểu theo khung **Input ➔ Auth ➔ Service/Logic ➔ DB ➔ Edge Case** (không ép nhớ cú pháp thuần).
+- **Nhiệm vụ B (Should do):**
+  - [ ] **Bảo vệ thần kinh & tình cảm:** Giữ thái độ điềm tĩnh 5 giây với PM/TL/BA và ranh giới nhẹ nhàng, không mang áp lực code về làm căng thẳng với Linh.
+  - [ ] **Vận động & Ngủ:** Duy trì Gym/Pickleball, ngủ trước 22:45; dùng nước lạnh + thở 4-7-8 nếu có thôi thúc thuốc lá/Porn.
 
 ---
 
 ## 🔄 VẤN ĐỀ CÒN BỎ NGỎ & THEO DÕI TIẾP (ACTIVE OPEN LOOPS)
-- [ ] **Kiểm tra lại Con Ếch A1:** Em đã tự giải thích lại được 1 endpoint/service `.NET` trong `cam2g` chưa? Phần nào trong `.NET` (DI, EF Core, Async, Auth) thấy lơ mơ nhất?
-- [ ] **Tình hình Linh & Không khí đầu tuần:** Nhắn tin cuối tuần với Linh có nhẹ nhàng hơn không? Thứ Hai vào `cam2g` áp dụng Quy tắc 5 giây với PM/TL/BA thế nào?
-- [ ] **Shadow Check:** Theo dõi việc giảm thuốc lá & Porn khi áp dụng DBT TIPP lúc stress.
+- [ ] **Phản hồi 3 câu hỏi chẩn đoán định hướng:** Chờ Hoàng Anh chia sẻ tác nhân chiều Thứ Hai và khoảnh khắc Flow/Kiệt sức thực tế.
+- [ ] **Kiểm tra lại AI Reverse-Review trên `cam2g`:** Em đã thử đọc hiểu 1 luồng `.NET` chưa? Phần nào (DI, EF Core, Async, Auth) thấy mơ hồ nhất?
+- [ ] **Tình hình Linh & Không khí đầu tuần:** Cuối tuần nhắn tin và đầu tuần vào lại `cam2g` với Linh có nhẹ nhàng hơn không?
+- [ ] **Shadow Check:** Theo dõi việc kiểm soát thuốc lá & Porn khi áp lực đầu tuần tăng lên.
 
 ---
 
 ## ⚡ HÀNH ĐỘNG VI MÔ KẾ TIẾP (NEXT IMMEDIATE MICRO-ACTION)
-- Hít thở sâu 4-7-8 (3 nhịp), nhắn cho Linh 1 tin ngắn ấm áp hỏi thăm về quê, rồi dành 20 phút đọc hiểu lại 1 file `.NET` gần nhất trong `cam2g`!
+- Thở 4-7-8 hai nhịp để hạ nhiệt vai gáy, rồi dành đúng **5 phút** trả lời Coach Anh 3 câu hỏi chẩn đoán ngay bên dưới — không cần trau chuốt câu chữ!
