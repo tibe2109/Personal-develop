@@ -5,9 +5,10 @@
 ---
 
 ## 🕒 METADATA PHIÊN GẦN NHẤT (LAST SESSION METADATA)
-- **Thời gian cập nhật:** `2026-11-30 15:46:00 +07:00` (Chiều Thứ Hai)
-- **Thiết bị & Môi trường:** `Linux Workstation` — Branch: `main`
+- **Thời gian cập nhật:** `2026-12-06 10:09:00 +07:00` (Sáng Chủ Nhật)
+- **Thiết bị & Môi trường:** `Windows PC` — Branch: `main`
 - **Tài liệu chiến lược trọng yếu vừa ban hành:**
+  - [`Plan/Cam-Nang-PM-AI-Driven-Va-Onboarding-30-Ngay-Phong-Moi.md`](file:///d:/Solution/Person-develop/Plan/Cam-Nang-PM-AI-Driven-Va-Onboarding-30-Ngay-Phong-Moi.md)
   - [`Sessions/11-2026/2026-11-30-Session-01-Dinh-Vi-Huong-Di-Phu-Hop-INFP-Va-Than-Kinh-Nhay-Cam.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Sessions/11-2026/2026-11-30-Session-01-Dinh-Vi-Huong-Di-Phu-Hop-INFP-Va-Than-Kinh-Nhay-Cam.md)
   - [`Plan/Bai-Hoc-01-Khoi-Tao-SaaS-PSM-I-Va-AWS-IAM.md`](file:///d:/Solution/Person-develop/Plan/Bai-Hoc-01-Khoi-Tao-SaaS-PSM-I-Va-AWS-IAM.md)
   - [`Plan/Kien-Truc-SaaS-E2E-AI-Playwright-Product.md`](file:///d:/Solution/Person-develop/Plan/Kien-Truc-SaaS-E2E-AI-Playwright-Product.md)
@@ -21,6 +22,7 @@
   - [`Plan/He-Thong-Ren-Luyen-Than-Kinh-Y-Chi-Va-Ban-Linh-Moi-Ngay.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/He-Thong-Ren-Luyen-Than-Kinh-Y-Chi-Va-Ban-Linh-Moi-Ngay.md)
   - [`Plan/Chien-Luoc-Lay-Lai-Vi-The-Va-Quyen-Ru-Tu-Nhien.md`](file:///media/hoanganh/disk1_vol1/Solution/Personal-develop/Plan/Chien-Luoc-Lay-Lai-Vi-The-Va-Quyen-Ru-Tu-Nhien.md)
 - **Mã định danh các phiên mốc:**
+  - *Chiến lược PM Thời đại AI & Onboarding 30 Ngày Phòng Mới:* [`Sessions/12-2026/2026-12-06-Session-01-Chien-Luoc-PM-AI-Driven-Va-Onboarding-Phong-Moi.md`](file:///d:/Solution/Person-develop/Sessions/12-2026/2026-12-06-Session-01-Chien-Luoc-PM-AI-Driven-Va-Onboarding-Phong-Moi.md)
   - *Phản biện Chiến lược Chứng chỉ CCAR-F / CCAR-P & Lịch học Sáng:* [`Sessions/11-2026/2026-11-29-Session-01-Phan-Bien-Chien-Luoc-Chung-Chi-CCAR-Va-Lich-Hoc-Sang.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-29-Session-01-Phan-Bien-Chien-Luoc-Chung-Chi-CCAR-Va-Lich-Hoc-Sang.md)
   - *Chữa lành Tự ti Kỹ thuật AI & Áp lực Làm chung Team với Người yêu:* [`Sessions/11-2026/2026-11-28-Session-02-Chua-Lanh-Tu-Ti-Ky-Thuat-AI-Va-Ap-Luc-Lam-Chung-Team-Voi-Nguoi-Yeu.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-28-Session-02-Chua-Lanh-Tu-Ti-Ky-Thuat-AI-Va-Ap-Luc-Lam-Chung-Team-Voi-Nguoi-Yeu.md)
   - *Khởi động Bài học Ngày 1: Giải phẫu Thần kinh Cơ mặt & Nụ cười Duchenne:* [`Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md`](file:///d:/Solution/Person-develop/Sessions/11-2026/2026-11-22-Session-01-Bai-Hoc-01-Giai-Phau-Nu-Cuoi-Duchenne-Va-Co-Mat.md)
